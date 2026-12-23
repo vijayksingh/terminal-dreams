@@ -31,8 +31,8 @@ ENV NEXT_PUBLIC_GIT_COMMIT=$GIT_COMMIT \
     NEXT_PUBLIC_GIT_BRANCH=$GIT_BRANCH \
     NEXT_TELEMETRY_DISABLED=1
 # Footfall (visits, errors, tests). Both values are public: they end up in the page. Empty means no tracking.
-ENV NEXT_PUBLIC_FOOTFALL_URL="" \
-    NEXT_PUBLIC_FOOTFALL_KEY=""
+ENV NEXT_PUBLIC_FOOTFALL_URL="https://footfall.unlocalhosted.com" \
+    NEXT_PUBLIC_FOOTFALL_KEY="ff_9e7d2411b5289336776b35d0"
 RUN npm run build && npm prune --omit=dev
 
 # ---------- runtime ----------
