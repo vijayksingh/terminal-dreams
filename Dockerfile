@@ -30,6 +30,9 @@ ARG GIT_BRANCH=""
 ENV NEXT_PUBLIC_GIT_COMMIT=$GIT_COMMIT \
     NEXT_PUBLIC_GIT_BRANCH=$GIT_BRANCH \
     NEXT_TELEMETRY_DISABLED=1
+# Footfall (visits, errors, tests). Both values are public: they end up in the page. Empty means no tracking.
+ENV NEXT_PUBLIC_FOOTFALL_URL="" \
+    NEXT_PUBLIC_FOOTFALL_KEY=""
 RUN npm run build && npm prune --omit=dev
 
 # ---------- runtime ----------

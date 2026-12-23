@@ -1,5 +1,6 @@
 import CommandPalette from "@/components/CommandPalette/CommandPalette";
 import { getCommandPaletteFdArticles } from "@/lib/frontend-design";
+import { Footfall } from "@/lib/footfall";
 import { getCommandPalettePosts } from "@/lib/posts";
 import { getCommandPalettePrinciples } from "@/lib/principles";
 import type { Metadata } from "next";
@@ -49,6 +50,7 @@ export default async function RootLayout({
       <head suppressHydrationWarning>
         {/* Theme init — must run before first paint to prevent flash. */}
         <Script src="/theme-init.js" strategy="beforeInteractive" />
+        <Footfall release={process.env.NEXT_PUBLIC_GIT_COMMIT} />
         {process.env.NODE_ENV === "development" && (
           <Script
             src="//unpkg.com/react-grab/dist/index.global.js"
