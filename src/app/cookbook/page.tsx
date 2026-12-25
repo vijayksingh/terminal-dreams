@@ -5,7 +5,7 @@ import { BreadcrumbBar } from "@/components/retro/BreadcrumbBar";
 import type { Metadata } from "next";
 
 export const metadata: Metadata = {
-  title: "Cookbook | Kitchen Recipe Playground",
+  title: { absolute: "Cookbook | Kitchen Recipe Playground" },
   description: "Explore recipes across curries, street food, drinks, sweets, and quick meals. Indian-forward cooking with a whimsical twist.",
 };
 

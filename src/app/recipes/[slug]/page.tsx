@@ -1,3 +1,4 @@
+import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import { MDXRemote } from "next-mdx-remote/rsc";
 import remarkGfm from "remark-gfm";
@@ -13,6 +14,13 @@ import { CodeAnnotator } from "@/mdx/shared/CodeAnnotator";
 import { CodeBlock } from "@/mdx/shared/CodeBlock";
 import { getAllRecipeSlugs, getRecipeBySlug, getRecipeMdx } from "@/lib/recipes";
 import { sharedComponents } from "@/mdx/registry";
+
+export async function generateMetadata({ params }: { params: Promise<{ slug: string }> }): Promise<Metadata> {
+  const { slug } = await params;
+  const recipe = (await getRecipeMdx(slug))?.frontmatter ?? (await getRecipeBySlug(slug));
+  if (!recipe) return {};
+  return { title: recipe.title, description: recipe.summary };
+}
 
 export async function generateStaticParams() {
   return getAllRecipeSlugs().map((slug) => ({ slug }));

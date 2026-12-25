@@ -1,7 +1,13 @@
+import type { Metadata } from "next";
 import { BreadcrumbBar } from "@/components/retro/BreadcrumbBar";
 import RetroFooter from "@/components/retro/RetroFooter";
 import styles from "@/components/retro/retro.module.css";
 import { WebringList, WebringSite } from "@/components/webring/WebringList";
+
+export const metadata: Metadata = {
+  title: "Webring",
+  description: "Neighbours in the digital underground: other personal sites worth a visit.",
+};
 
 export const dynamic = "force-dynamic";
 

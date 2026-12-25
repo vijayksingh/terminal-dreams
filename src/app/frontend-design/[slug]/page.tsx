@@ -1,3 +1,4 @@
+import type { Metadata } from "next";
 import styles from "@/components/retro/retro.module.css";
 import fdStyles from "@/components/frontend-design/frontend-design.module.css";
 import { BreadcrumbBar } from "@/components/retro/BreadcrumbBar";
@@ -15,6 +16,12 @@ import { MDXRemote } from "next-mdx-remote/rsc";
 import { notFound } from "next/navigation";
 import remarkGfm from "remark-gfm";
 import Link from "next/link";
+
+export async function generateMetadata({ params }: { params: Promise<{ slug: string }> }): Promise<Metadata> {
+  const article = await getFdArticleBySlug((await params).slug);
+  if (!article) return {};
+  return { title: article.frontmatter.title, description: article.frontmatter.summary };
+}
 
 export async function generateStaticParams() {
   return getAllFdArticleSlugs().map((slug) => ({ slug }));

@@ -1,3 +1,4 @@
+import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { BreadcrumbBar } from "@/components/retro/BreadcrumbBar";
@@ -8,6 +9,12 @@ import {
   getLearningPathBySlug,
   getPrincipleBySlug,
 } from "@/lib/principles";
+
+export async function generateMetadata({ params }: { params: Promise<{ "path-slug": string }> }): Promise<Metadata> {
+  const learningPath = getLearningPathBySlug((await params)["path-slug"]);
+  if (!learningPath) return {};
+  return { title: learningPath.name, description: `${learningPath.description}. The principles in the order to read them.` };
+}
 
 export async function generateStaticParams() {
   return LEARNING_PATHS.map((p) => ({ "path-slug": p.slug }));

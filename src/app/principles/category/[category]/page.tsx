@@ -1,3 +1,4 @@
+import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { BreadcrumbBar } from "@/components/retro/BreadcrumbBar";
@@ -9,6 +10,12 @@ import {
   getPrinciplesByCategory,
 } from "@/lib/principles";
 import type { PrincipleCategory } from "@/lib/principle-types";
+
+export async function generateMetadata({ params }: { params: Promise<{ category: string }> }): Promise<Metadata> {
+  const info = getCategoryBySlug((await params).category as PrincipleCategory);
+  if (!info) return {};
+  return { title: `${info.name} principles`, description: `${info.description}. Every principle I have written down about it.` };
+}
 
 export async function generateStaticParams() {
   return CATEGORIES.map((c) => ({ category: c.slug }));

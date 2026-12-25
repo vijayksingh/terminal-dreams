@@ -1,3 +1,4 @@
+import type { Metadata } from "next";
 import styles from "@/components/retro/retro.module.css";
 import { BreadcrumbBar } from "@/components/retro/BreadcrumbBar";
 // import { ScanlineOverlay } from "@/components/retro/RetroDecor";
@@ -10,6 +11,12 @@ import { buildComponentsForSlug } from "@/mdx/registry";
 import { MDXRemote } from "next-mdx-remote/rsc";
 import { notFound } from "next/navigation";
 import remarkGfm from "remark-gfm";
+
+export async function generateMetadata({ params }: { params: Promise<{ slug: string }> }): Promise<Metadata> {
+  const post = await getPostBySlug((await params).slug);
+  if (!post) return {};
+  return { title: post.frontmatter.title, description: post.frontmatter.summary };
+}
 
 export async function generateStaticParams() {
   return getAllPostSlugs().map((slug) => ({ slug }));

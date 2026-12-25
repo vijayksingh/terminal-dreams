@@ -1,3 +1,4 @@
+import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 
@@ -5,6 +6,11 @@ import { BreadcrumbBar } from "@/components/retro/BreadcrumbBar";
 import { RetroFooter } from "@/components/retro/RetroFooter";
 import styles from "@/components/retro/retro.module.css";
 import { getAllRecipeSlugs, getRecipeBySlug } from "@/lib/recipes";
+
+export const metadata: Metadata = {
+  title: "Recipes",
+  description: "Interactive walkthroughs that build one component from the first line to the finished thing.",
+};
 
 export default async function RecipesPage() {
   const slugs = getAllRecipeSlugs();

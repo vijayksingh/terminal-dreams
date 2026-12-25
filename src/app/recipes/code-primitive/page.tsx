@@ -1,3 +1,4 @@
+import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import { MDXRemote } from "next-mdx-remote/rsc";
 import remarkGfm from "remark-gfm";
@@ -12,6 +13,11 @@ import { CodeBlock } from "@/mdx/shared/CodeBlock";
 import { SeriesLabPage } from "@/components/recipe-lab/SeriesLabPage";
 import { getRecipeMdx } from "@/lib/recipes";
 import styles from "@/components/recipe-lab/recipe-lab.module.css";
+
+export const metadata: Metadata = {
+  title: "A code block, from highlight bar to inline bridge",
+  description: "Four steps that turn a plain code block into one you can click, wrap and link to from the text.",
+};
 
 const PHASE_SLUGS = [
   { slug: "code-primitive-1-highlight-bar", phase: 1, subtitle: "The Highlight Bar" },

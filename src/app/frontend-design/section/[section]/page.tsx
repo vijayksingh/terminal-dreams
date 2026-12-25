@@ -1,3 +1,4 @@
+import type { Metadata } from "next";
 import styles from "@/components/retro/retro.module.css";
 import fdStyles from "@/components/frontend-design/frontend-design.module.css";
 import { BreadcrumbBar } from "@/components/retro/BreadcrumbBar";
@@ -6,6 +7,13 @@ import { SECTIONS, getStopsForSection } from "@/lib/frontend-design-data";
 import type { FdSectionSlug } from "@/lib/frontend-design-types";
 import Link from "next/link";
 import { notFound } from "next/navigation";
+
+export async function generateMetadata({ params }: { params: Promise<{ section: string }> }): Promise<Metadata> {
+  const { section: slug } = await params;
+  const section = SECTIONS.find((s) => s.slug === slug);
+  if (!section) return {};
+  return { title: `${section.name} for frontend design`, description: `${section.description}.` };
+}
 
 export async function generateStaticParams() {
   return SECTIONS.map((s) => ({ section: s.slug }));

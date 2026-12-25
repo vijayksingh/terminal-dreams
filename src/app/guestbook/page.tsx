@@ -1,8 +1,14 @@
+import type { Metadata } from "next";
 import { BreadcrumbBar } from "@/components/retro/BreadcrumbBar";
 import RetroFooter from "@/components/retro/RetroFooter";
 import styles from "@/components/retro/retro.module.css";
 import { GuestbookForm } from "@/components/guestbook/GuestbookForm";
 import { GuestbookList } from "@/components/guestbook/GuestbookList";
+
+export const metadata: Metadata = {
+  title: "Guestbook",
+  description: "Leave a message, like on the old web.",
+};
 
 export const dynamic = "force-dynamic";
 

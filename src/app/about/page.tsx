@@ -1,3 +1,4 @@
+import type { Metadata } from "next";
 import { BreadcrumbBar } from "@/components/retro/BreadcrumbBar";
 import RetroFooter from "@/components/retro/RetroFooter";
 import retro from "@/components/retro/retro.module.css";
@@ -14,6 +15,11 @@ import { AboutStats } from "@/components/about/AboutStats";
 import { GithubHeatmap } from "@/components/about/GithubHeatmap";
 import { RecentCommits } from "@/components/about/RecentCommits";
 import { RecentPosts } from "@/components/about/RecentPosts";
+
+export const metadata: Metadata = {
+  title: "About",
+  description: "Who writes TERMINAL_DREAMS, what I build, and where to find the rest of it.",
+};
 
 export const revalidate = 600; // 10 min — page mixes PB live data + cached GitHub
 

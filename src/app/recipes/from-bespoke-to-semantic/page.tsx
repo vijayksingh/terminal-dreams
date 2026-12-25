@@ -1,3 +1,4 @@
+import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import { MDXRemote } from "next-mdx-remote/rsc";
 import remarkGfm from "remark-gfm";
@@ -12,6 +13,11 @@ import { CodeBlock } from "@/mdx/shared/CodeBlock";
 import { BespokeSemanticSeriesPage } from "@/components/recipe-lab/BespokeSemanticSeriesPage";
 import { getRecipeMdx } from "@/lib/recipes";
 import styles from "@/components/recipe-lab/recipe-lab.module.css";
+
+export const metadata: Metadata = {
+  title: "From bespoke to semantic",
+  description: "Four steps that turn a one-off flow diagram into compound components with a semantic layer.",
+};
 
 const PHASE_SLUGS = [
   { slug: "from-bespoke-to-semantic-1", phase: 1, subtitle: "The Debt and the Monolith" },

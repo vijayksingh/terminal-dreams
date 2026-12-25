@@ -25,7 +25,7 @@ export async function generateMetadata({ params }: PageProps): Promise<Metadata>
   }
 
   return {
-    title: `${recipe.title} | Kitchen Recipe Playground`,
+    title: { absolute: `${recipe.title} | Kitchen Recipe Playground` },
     description: recipe.description,
   };
 }

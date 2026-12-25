@@ -29,8 +29,11 @@ const fraunces = Fraunces({
 });
 
 export const metadata: Metadata = {
-  title: "TERMINAL_DREAMS",
+  metadataBase: new URL("https://dprophecyguy.com"),
+  title: { default: "TERMINAL_DREAMS", template: "%s | TERMINAL_DREAMS" },
   description: "Nostalgic bytes from the digital underground",
+  // "./" is the page's own address, without a query, so every page names itself.
+  alternates: { canonical: "./" },
 };
 
 export default async function RootLayout({

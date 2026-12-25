@@ -1,5 +1,11 @@
+import type { Metadata } from "next";
 import { BreadcrumbBar } from "@/components/retro/BreadcrumbBar";
 import CraftPlayground from "@/components/playground/CraftPlayground";
+
+export const metadata: Metadata = {
+  title: "Playground",
+  description: "A React and TypeScript editor that runs in the browser.",
+};
 
 export default function PlaygroundPage() {
   return (

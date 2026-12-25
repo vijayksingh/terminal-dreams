@@ -1,0 +1,346 @@
+{
+  "/": {
+    "print": "8dbcb0c3063f9bf4",
+    "changed": "2026-12-25"
+  },
+  "/about": {
+    "print": "087e87e6b5d462f1",
+    "changed": "2026-12-25"
+  },
+  "/blog/anatomy-of-an-agent-harness": {
+    "print": "8c16f77910d66cdf",
+    "changed": "2026-05-15"
+  },
+  "/blog/frontend-architecture-patterns": {
+    "print": "2038972068c3d42c",
+    "changed": "2026-05-15"
+  },
+  "/blog/how-we-built-the-playground": {
+    "print": "5ebe87066c412230",
+    "changed": "2026-05-15"
+  },
+  "/cookbook": {
+    "print": "9a2e378d16e78592",
+    "changed": "2026-12-25"
+  },
+  "/cookbook/bombay-sandwich": {
+    "print": "053a040c44c2a41f",
+    "changed": "2026-03-07"
+  },
+  "/cookbook/butter-chicken": {
+    "print": "484d8ea9e738dd79",
+    "changed": "2026-03-07"
+  },
+  "/cookbook/chole": {
+    "print": "d4937bd4cc6067ca",
+    "changed": "2026-03-07"
+  },
+  "/cookbook/egg-bhurji": {
+    "print": "0c23e0d889db151b",
+    "changed": "2026-03-07"
+  },
+  "/cookbook/eggless-chocolate-cake": {
+    "print": "b4039d79a9bc4c62",
+    "changed": "2026-03-07"
+  },
+  "/cookbook/filter-coffee": {
+    "print": "6a8bea5440565e35",
+    "changed": "2026-03-07"
+  },
+  "/cookbook/gulab-jamun": {
+    "print": "297b5d4c3e93687c",
+    "changed": "2026-03-07"
+  },
+  "/cookbook/jeera-rice": {
+    "print": "497f2161a7da2e78",
+    "changed": "2026-03-07"
+  },
+  "/cookbook/keema-pav": {
+    "print": "4b167897054502e3",
+    "changed": "2026-03-07"
+  },
+  "/cookbook/kerala-fish-curry": {
+    "print": "5c9928b6c5bcde54",
+    "changed": "2026-03-07"
+  },
+  "/cookbook/kokum-sharbat": {
+    "print": "c6157847e9be5a3c",
+    "changed": "2026-03-07"
+  },
+  "/cookbook/mango-lassi": {
+    "print": "b57291e046081857",
+    "changed": "2026-03-07"
+  },
+  "/cookbook/masala-chai": {
+    "print": "cffeed3c9e4f100d",
+    "changed": "2026-03-07"
+  },
+  "/cookbook/masala-chai-cookies": {
+    "print": "b6c622948d289c5d",
+    "changed": "2026-03-07"
+  },
+  "/cookbook/masala-maggi": {
+    "print": "b7fe7c659f8132f7",
+    "changed": "2026-03-07"
+  },
+  "/cookbook/old-monk-old-fashioned": {
+    "print": "db37f0b7f06b00c2",
+    "changed": "2026-03-07"
+  },
+  "/cookbook/pani-puri": {
+    "print": "31960cbd977bdc7b",
+    "changed": "2026-03-07"
+  },
+  "/cookbook/shahi-tukda": {
+    "print": "f665c24e631ac2f9",
+    "changed": "2026-03-07"
+  },
+  "/cookbook/tadka-dal": {
+    "print": "9959db4ed3c324c8",
+    "changed": "2026-03-07"
+  },
+  "/cookbook/thai-green-curry": {
+    "print": "2ddf267fd3186d46",
+    "changed": "2026-03-07"
+  },
+  "/cookbook/vada-pav": {
+    "print": "77ad7e6ab1ccf9e0",
+    "changed": "2026-03-07"
+  },
+  "/footfall": {
+    "print": "25bd673cfdc3bc24",
+    "changed": "2026-12-24"
+  },
+  "/footfall/privacy": {
+    "print": "8f402059f99577ab",
+    "changed": "2026-12-24"
+  },
+  "/frontend-design": {
+    "print": "2b5cd0c1fe44369c",
+    "changed": "2026-12-25"
+  },
+  "/frontend-design/box-model": {
+    "print": "84a6cb2c8e1f9a2c",
+    "changed": "2026-05-19"
+  },
+  "/frontend-design/bundle-optimization": {
+    "print": "ab4993b6d72e915c",
+    "changed": "2026-05-21"
+  },
+  "/frontend-design/canvas-vs-dom": {
+    "print": "1f32e1b49d92c250",
+    "changed": "2026-05-25"
+  },
+  "/frontend-design/core-web-vitals": {
+    "print": "52fd57af00c07e3f",
+    "changed": "2026-05-21"
+  },
+  "/frontend-design/design-autocomplete": {
+    "print": "61451c566169ac1b",
+    "changed": "2026-05-20"
+  },
+  "/frontend-design/design-booking-platform": {
+    "print": "615d02ca6a302489",
+    "changed": "2026-05-19"
+  },
+  "/frontend-design/design-collaborative-whiteboard": {
+    "print": "2909b6b684f758ad",
+    "changed": "2026-05-20"
+  },
+  "/frontend-design/design-drag-drop": {
+    "print": "409fa65c18dc3b70",
+    "changed": "2026-05-20"
+  },
+  "/frontend-design/design-image-gallery": {
+    "print": "3bb7cac3a6940418",
+    "changed": "2026-05-19"
+  },
+  "/frontend-design/design-microfrontend": {
+    "print": "e5c48141a67f8646",
+    "changed": "2026-05-20"
+  },
+  "/frontend-design/design-multi-tab-sync": {
+    "print": "d3cf018fd818cad5",
+    "changed": "2026-05-20"
+  },
+  "/frontend-design/design-news-feed": {
+    "print": "945b0e7fbcffbfcf",
+    "changed": "2026-05-20"
+  },
+  "/frontend-design/design-notification-system": {
+    "print": "075b6ee2bd153bad",
+    "changed": "2026-05-20"
+  },
+  "/frontend-design/design-offline-first-app": {
+    "print": "e86272d73462b183",
+    "changed": "2026-05-20"
+  },
+  "/frontend-design/design-realtime-chat": {
+    "print": "3890b435b41a801e",
+    "changed": "2026-05-20"
+  },
+  "/frontend-design/design-spreadsheet": {
+    "print": "fc7d84753b6ddb9e",
+    "changed": "2026-05-20"
+  },
+  "/frontend-design/design-video-streaming": {
+    "print": "85e7ca53de06883b",
+    "changed": "2026-05-20"
+  },
+  "/frontend-design/design-web-performance": {
+    "print": "ec8550009d7a4244",
+    "changed": "2026-05-21"
+  },
+  "/frontend-design/fixed-vs-variable-height": {
+    "print": "dd7ccb760579527a",
+    "changed": "2026-05-25"
+  },
+  "/frontend-design/perf-css": {
+    "print": "3ed337ef732b6aa2",
+    "changed": "2026-05-21"
+  },
+  "/frontend-design/perf-images": {
+    "print": "7444dcb8d52633cf",
+    "changed": "2026-05-21"
+  },
+  "/frontend-design/perf-javascript": {
+    "print": "201a4e7a167969e4",
+    "changed": "2026-05-21"
+  },
+  "/frontend-design/perf-other-assets": {
+    "print": "e38205f50494399d",
+    "changed": "2026-05-21"
+  },
+  "/frontend-design/resource-hints": {
+    "print": "b0b32fea12ad9ad2",
+    "changed": "2026-05-21"
+  },
+  "/frontend-design/section/core-fundamentals": {
+    "print": "84a6cb2c8e1f9a2c",
+    "changed": "2026-05-19"
+  },
+  "/frontend-design/section/performance": {
+    "print": "624d65323365431b",
+    "changed": "2026-05-21"
+  },
+  "/frontend-design/section/system-design-problems": {
+    "print": "e1d812d557561800",
+    "changed": "2026-05-21"
+  },
+  "/frontend-design/section/virtualisation": {
+    "print": "f8b4086b698a53ec",
+    "changed": "2026-05-25"
+  },
+  "/frontend-design/tree-grid-virtualization": {
+    "print": "47ef2a4840a5c265",
+    "changed": "2026-05-25"
+  },
+  "/frontend-design/virtual-scroll-implementation": {
+    "print": "f2374a83c45d5fe9",
+    "changed": "2026-05-25"
+  },
+  "/frontend-design/windowing-fundamentals": {
+    "print": "cf989e15f88bd493",
+    "changed": "2026-05-20"
+  },
+  "/guestbook": {
+    "print": "14ec406676b316e2",
+    "changed": "2026-12-25"
+  },
+  "/playground": {
+    "print": "b804b8ab929e42e7",
+    "changed": "2026-12-25"
+  },
+  "/principles": {
+    "print": "9ddd93d6d8cf3918",
+    "changed": "2026-12-25"
+  },
+  "/principles/category/architecture": {
+    "print": "1a979078e6ffe0f8",
+    "changed": "2026-05-19"
+  },
+  "/principles/category/component-design": {
+    "print": "e07af4de93cba8a9",
+    "changed": "2026-05-19"
+  },
+  "/principles/category/performance": {
+    "print": "648a8fe27dde0a96",
+    "changed": "2026-05-19"
+  },
+  "/principles/category/state-management": {
+    "print": "648a8fe27dde0a96",
+    "changed": "2026-05-19"
+  },
+  "/principles/compound-components": {
+    "print": "6b6abb1bbdc859a8",
+    "changed": "2026-05-19"
+  },
+  "/principles/derived-state": {
+    "print": "648a8fe27dde0a96",
+    "changed": "2026-05-19"
+  },
+  "/principles/path/build-a-composable-component": {
+    "print": "e07af4de93cba8a9",
+    "changed": "2026-05-19"
+  },
+  "/principles/path/optimize-a-slow-react-app": {
+    "print": "648a8fe27dde0a96",
+    "changed": "2026-05-19"
+  },
+  "/principles/primitive-composition": {
+    "print": "1a979078e6ffe0f8",
+    "changed": "2026-05-19"
+  },
+  "/recipes": {
+    "print": "8f67b6761986dffe",
+    "changed": "2026-12-25"
+  },
+  "/recipes/code-primitive": {
+    "print": "27d394a86f227e36",
+    "changed": "2026-12-25"
+  },
+  "/recipes/code-primitive-1-highlight-bar": {
+    "print": "5fdbaec8442b3f7f",
+    "changed": "2026-05-05"
+  },
+  "/recipes/code-primitive-2-clickable-lines": {
+    "print": "061e506b0f243404",
+    "changed": "2026-05-05"
+  },
+  "/recipes/code-primitive-3-wrappers": {
+    "print": "df8b2fd821ba2a70",
+    "changed": "2026-05-05"
+  },
+  "/recipes/code-primitive-4-inline-bridge": {
+    "print": "f028f37db1a47110",
+    "changed": "2026-05-05"
+  },
+  "/recipes/from-bespoke-to-semantic": {
+    "print": "d87972b573a0b2e8",
+    "changed": "2026-12-25"
+  },
+  "/recipes/from-bespoke-to-semantic-1": {
+    "print": "2b341b2ebd2f85dc",
+    "changed": "2026-05-15"
+  },
+  "/recipes/from-bespoke-to-semantic-2": {
+    "print": "1136db4642905484",
+    "changed": "2026-05-15"
+  },
+  "/recipes/from-bespoke-to-semantic-3": {
+    "print": "8c4e7e9c39219d15",
+    "changed": "2026-05-15"
+  },
+  "/recipes/from-bespoke-to-semantic-4": {
+    "print": "e8949a33252f781b",
+    "changed": "2026-05-15"
+  },
+  "/recipes/live-search": {
+    "print": "d6220dda9f0980c8",
+    "changed": "2026-05-21"
+  },
+  "/webring": {
+    "print": "361794197a87acae",
+    "changed": "2026-12-25"
+  }
+}

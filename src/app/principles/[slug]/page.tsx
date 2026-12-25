@@ -1,3 +1,4 @@
+import type { Metadata } from "next";
 import styles from "@/components/retro/retro.module.css";
 import pStyles from "@/components/principles/principles.module.css";
 import { BreadcrumbBar } from "@/components/retro/BreadcrumbBar";
@@ -14,6 +15,12 @@ import { buildComponentsForPrincipleSlug } from "@/mdx/principle-registry";
 import { MDXRemote } from "next-mdx-remote/rsc";
 import { notFound } from "next/navigation";
 import remarkGfm from "remark-gfm";
+
+export async function generateMetadata({ params }: { params: Promise<{ slug: string }> }): Promise<Metadata> {
+  const principle = await getPrincipleBySlug((await params).slug);
+  if (!principle) return {};
+  return { title: principle.frontmatter.title, description: principle.frontmatter.summary };
+}
 
 export async function generateStaticParams() {
   return getAllPrincipleSlugs().map((slug) => ({ slug }));
